@@ -183,5 +183,7 @@ This section provides access to the project documentation, design diagrams, and 
 - [Application Source Code](../src/main.py)
 - [Project README](../README.md)
 - [Project Website](index.html)
-
-Additional UML diagram links will be added after the diagram files are uploaded to the artifacts directory.
+- [Activity Diagram](../artifacts/activity_diagram.md)
+- [Class Diagram](../artifacts/class_diagram.md)
+- [Sequence Diagram](../artifacts/sequence_diagram.md)
+- [Use Case Diagram](../artifacts/use_case_diagram.md)
