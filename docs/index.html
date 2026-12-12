@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cargo Logistics System</title>
-
 <style>
 body {
 font-family: Arial, sans-serif;
@@ -13,20 +12,17 @@ background: #f4f6f8;
 color: #222;
 line-height: 1.6;
 }
-
 header {
 background: #183b65;
 color: white;
 text-align: center;
 padding: 45px 20px;
 }
-
 main {
 max-width: 900px;
 margin: 30px auto;
 padding: 0 20px;
 }
-
 section {
 background: white;
 padding: 25px;
@@ -34,20 +30,24 @@ margin-bottom: 20px;
 border-radius: 10px;
 box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
-
 h2 {
 color: #183b65;
 }
-
 a {
 color: #1465a8;
 text-decoration: none;
 }
-
 a:hover {
 text-decoration: underline;
 }
-
+li {
+margin-bottom: 10px;
+}
+pre {
+background: #f4f6f8;
+padding: 15px;
+border-radius: 5px;
+}
 footer {
 text-align: center;
 padding: 25px;
@@ -60,8 +60,8 @@ color: #666;
 
 <header>
 <h1>Cargo Logistics System</h1>
-<p>CIS 641 Term Project</p>
-<p>Ahmad Alhadab | Fall 2026</p>
+<p>CIS 641 - Systems Analysis and Design</p>
+<p>Ahmad Alhadab | Solo Systems | Fall 2026</p>
 </header>
 
 <main>
@@ -69,32 +69,126 @@ color: #666;
 <section>
 <h2>Project Overview</h2>
 <p>
-The Cargo Logistics System is designed to help manage shipments,
-drivers, vehicles, and shipment status. The goal of the project is
-to make daily transportation operations more organized and easier
-to manage.
+The Cargo Logistics System helps small transportation companies
+manage shipments, drivers, vehicles, delivery status, payments,
+expenses, and financial reports. The application uses Python
+and SQLite to provide a command-line interface and persistent
+data storage.
 </p>
 </section>
 
 <section>
+<h2>System Features</h2>
+<ul>
+<li>User authentication</li>
+<li>Shipment creation and management</li>
+<li>Driver and vehicle registration</li>
+<li>Driver and vehicle assignment</li>
+<li>Shipment status tracking</li>
+<li>Payment and expense recording</li>
+<li>Financial report generation</li>
+<li>Persistent SQLite database storage</li>
+</ul>
+</section>
+
+<section>
 <h2>Project Documents</h2>
-
-<p>
-<a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/blob/main/docs/software_requirements_specification.md">
-Software Requirements Specification
+<ul>
+<li>
+<a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/blob/main/docs/software_requirements_specification_final.md">
+Final Software Requirements Specification
 </a>
-</p>
-
-<p>
+</li>
+<li>
+<a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/blob/main/docs/software_requirements_specification.md">
+Midterm Software Requirements Specification
+</a>
+</li>
+<li>
 <a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/blob/main/docs/proposal-template.md">
 Project Proposal
 </a>
-</p>
+</li>
+<li>
+<a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/tree/main/docs">
+All Project Documents and Traceability Matrix
+</a>
+</li>
+</ul>
+</section>
 
+<section>
+<h2>Software Design Artifacts</h2>
+<p>
+The project includes use case, class, activity, and sequence
+diagrams describing the system design.
+</p>
 <p>
 <a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/tree/main/artifacts">
-Project Artifacts
+View All Design Artifacts
 </a>
+</p>
+</section>
+
+<section>
+<h2>Software Testing</h2>
+<ul>
+<li>
+<a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/blob/main/docs/test_plan.md">
+Software Test Plan
+</a>
+</li>
+<li>
+<a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/blob/main/tests/test_results.md">
+Software Test Results
+</a>
+</li>
+</ul>
+</section>
+
+<section>
+<h2>Installation and Source Code</h2>
+<p>
+Python 3.10 or later is required. No external Python packages
+are needed.
+</p>
+<p>Download or clone the repository and run:</p>
+
+<pre><code>python src/main.py</code></pre>
+
+<p>
+Create an administrator account on the first launch, log in,
+and select an operation from the main menu.
+</p>
+<ul>
+<li>
+<a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/blob/main/src/main.py">
+Application Source Code
+</a>
+</li>
+<li>
+<a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/blob/main/README.md">
+Project README and Installation Instructions
+</a>
+</li>
+</ul>
+</section>
+
+<section>
+<h2>Meeting Minutes</h2>
+<p>
+<a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems/tree/main/meetings">
+View Project Meeting Minutes
+</a>
+</p>
+</section>
+
+<section>
+<h2>Project Status</h2>
+<p>
+The core application has been implemented and basic functionality
+has been manually verified on Windows. Additional testing and
+cross-platform verification remain pending.
 </p>
 </section>
 
@@ -102,7 +196,7 @@ Project Artifacts
 <h2>Project Repository</h2>
 <p>
 <a href="https://github.com/ahmadalhadab/GVSU-CIS641-SoloSystems">
-View Project on GitHub
+View Complete Project on GitHub
 </a>
 </p>
 </section>
@@ -111,6 +205,7 @@ View Project on GitHub
 
 <footer>
 <p>CIS 641 | Grand Valley State University | Fall 2026</p>
+<p>Ahmad Alhadab | Solo Systems</p>
 </footer>
 
 </body>
